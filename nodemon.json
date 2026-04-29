@@ -1,0 +1,13 @@
+{
+    "watch": [
+        "src"
+    ],
+    "ext": "ts",
+    "exec": "ts-node src/index.ts",
+    "ignore": [
+        "data/*",
+        "reviews.json",
+        "blacklist.json",
+        "*.json"
+    ]
+}
